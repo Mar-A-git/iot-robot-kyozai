@@ -69,6 +69,8 @@ ch08_lets_move/      08章 動かしてみる
   head_nonblock/     (3) 1⃣ 首を斜めに動かす（非ブロッキング）
   head_pat_swing/    (3) 2⃣ 頭をなでると、首を振って喜ぶ
   head_pat_spin/     (3) 3⃣ 頭をなでると、困った顔で1回転する
+ch09_sound/          09章 音で命を吹き込む
+  voice_hello/       (3) 1⃣ 画面を押すと、あいさつを再生する（microSDの /voice/hello.wav）
 ```
 
 ## ライセンス
