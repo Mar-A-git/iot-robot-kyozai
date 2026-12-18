@@ -71,6 +71,8 @@ ch08_lets_move/      08章 動かしてみる
   head_pat_spin/     (3) 3⃣ 頭をなでると、困った顔で1回転する
 ch09_sound/          09章 音で命を吹き込む
   voice_hello/       (3) 1⃣ 画面を押すと、あいさつを再生する（microSDの /voice/hello.wav）
+  voice_face/        (3) 2⃣ 押した場所で表情を変えて、表情に合った声を再生する
+  voice_pat/         (3) 3⃣ 頭をなでると、笑顔でお礼を言う
 ```
 
 ## ライセンス
